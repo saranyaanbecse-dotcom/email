@@ -1,0 +1,17 @@
+.email-item {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+   margin-left:300px;
+}
+
+.email-item.unread {
+  background-color: #fff;
+  font-weight: bold;
+}
+
+.email-item.read {
+  background-color: #b4adad;
+  font-weight: normal;
+}
